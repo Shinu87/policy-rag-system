@@ -20,7 +20,7 @@ The focus of this project is prompt engineering, retrieval quality, and evaluati
 ## 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Shinu87/policy-rag-system.git
 cd rag-policy-assistant
 ```
 
@@ -335,3 +335,4 @@ The system successfully:
 These results demonstrate reliable retrieval performance and effective prompt grounding.
 
 ---
+
